@@ -1,0 +1,6 @@
+V10 integration validation (2026-12-25)
+- 27 automated tests: original model/scenarios/expansion/transport (24), integration identity/math/actual effect (3), PASS. Real installed SimPy.
+- Seed 42 matched S0 versus 4 trucks + 2 transport workers + 2 shops: March 10.6667 -> 5.0 h; hive transport wait 78.0952 -> 24.7619 min; trial sales 2144 -> 2216 kg; damaged frames 402 -> 394; honey loss 119.5 -> 119.5 kg; packing waiting 887.7505 -> 932.2115 min.
+- Streamlit AppTest: apply 4 trucks/2 extra workers/2 shops; visit all 8 pages; same run ID persisted; no app exceptions.
+- Chromium offline test: plan selection synchronizes comparison, chapter resource/fleet/retail tables, and 3D; actual replay contains correct 4 trucks and second shop. Reference report 20 rows preserved.
+- No real data validation. Market demand/capacity/path/cost, missing harvest dates, and other old model assumptions remain explicit limitations.

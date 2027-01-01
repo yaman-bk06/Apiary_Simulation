@@ -1,0 +1,17 @@
+V6 / Native SimPy 4.1.1 / Streamlit 1.69.0
+Model source identical to V5.1.
+Unit tests: 18 passed. The seven policy tests were also repeated after outlet allocation was refined.
+Streamlit panel: watch, close, reopen, paired 300-run comparison and sidebar results tested.
+Chromium WebGL: mouse, guide, January weather, vehicle replay, free camera and warehouse entry tested.
+S0 and S1 | seeds 42–341 inclusive | random yield and warm days, incidents and winter risk enabled
+{
+  "S0_loss_kg": 839.1528333333333,
+  "S0_damaged": 186.76,
+  "S0_sorting_days": 1.521427613358408,
+  "S0_added_cost": 0.0,
+  "selected_loss_kg": 769.6156666666667,
+  "selected_damaged": 186.70666666666668,
+  "selected_sorting_days": 2.443698970285818,
+  "selected_added_cost": 0.0
+}
+Timing and ground truth on the user device have not been established.

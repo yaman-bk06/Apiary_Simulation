@@ -1,0 +1,10 @@
+V9 reference experiment and verification
+- 24 Python tests passed with SimPy 4.1.1 (6 expansion tests + 18 previous tests).
+- Expansion baseline reproduces S0 transport ledger exactly for the deterministic test. Original model service times remain; model.py only adds a routing hook. scenarios.py is unchanged from V8.
+- All conservation, exclusive resource allocation and transport ledger tests passed for 4-truck / dedicated-crew / second-store conditions.
+- Report queue recalculated directly from 20 provided rows: mean 1.44 min, wait probability 25%, max 7.6 min, A 89.344%, B 76.230%.
+- Streamlit AppTest: original run, decision lab, one-run comparison, combined 4-truck + 2-store replay selection, report page checked.
+- Browser WebGL smoke: proposed store is on road network, 4 trucks, real SHOP-002 delivery enters unloading at second-store dock; store inventory/sales inspector present.
+- Real-engine experiment: 300 paired replications per plan, 5 plans, 1500 runs, seeds 42–341. CSVs + assumptions JSON under data/.
+- Limitations: demand/retail capacity/routing assumptions not field measurements; annual model retains previous 5 harvest entries and October wrap-up; report lacks the full seven-season schedule. New store has no extra real-market demand, no claimed profit, and no staff use from the original six workers.
+- Standalone lab browser: five selectable plans, 1500-run results, original 20-row report table, compressed actual TR+ replay loaded with four trucks and proposed outlet.

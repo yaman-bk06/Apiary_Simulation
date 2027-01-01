@@ -1,0 +1,26 @@
+V5 transport verification — default seed 42, Native SimPy 4.1.1
+Trips: 59
+Events: 10738
+Checks passed: 13/13
+
+Hive conservation + route origins | PASS | 150 hives; all at Rajib
+Honey mass balance | PASS | Potential = loss + uncollected + shipped
+Frame flow conservation | PASS | 2263 processed instances
+Storage limit | PASS | capacity 400
+Tank volume bounds | PASS | No negative / overflowing maturators
+Exclusive resource allocation | PASS | 0 overlaps
+Course table arithmetic | PASS | W=B−A; T=W+S
+Chronological events | PASS | Monotonic event clock
+Single-server teaching case | PASS | 56 wait; 22 idle; end 126
+Multi-server teaching case | PASS | 32 wait; end 43
+Five-hour moth threshold | PASS | All at-risk frames handled / damaged at t+300
+Hive transport capacities | PASS | 30 or 50; no overload
+Transport timeline and Chapter 3 | PASS | 59 trips; W + S = T; phase durations = S; event IDs matched
+
+Unit tests:
+11 tests passed, including 4 dedicated transport tests.
+Model.py unchanged from V4.
+Field validation and device-specific frame rate not established.
+Browser WebGL test: PASS — truck route and dock continuity, cargo progression, worker movement, 150 hive conservation, event links, and warehouse entry. Tested on Chromium software WebGL, not user hardware.
+
+V5.1 camera test: PASS — left drag rotation, right drag translation, wheel dolly, middle-button altitude, indoor/exterior free mode and truck detachment with unchanged clock and selected trip. Model and ledger unchanged from V5.

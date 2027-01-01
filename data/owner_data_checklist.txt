@@ -1,0 +1,27 @@
+APIARY FIELD DATA COLLECTION CHECKLIST
+Record only measured/confirmed values, the source, date and unit.
+No personal or customer information is required.
+
+1. Annual calendar: actual dates, bloom periods, release dates and hard
+   deadlines for feeding, preparation, moves, harvest and wintering.
+2. Fleet: capacity per vehicle (hives), storage/loading area, distances and
+   actual travel times to and from each site. Confirm available vehicles.
+3. Labor: available workers, crew composition, shift hours, whether workers
+   ride with trucks, breaks, overnight/overtime rules.
+4. Trip observations: at least 20 comparable full-load clear-weather
+   main-to-Rajib trips across several dates, preferably 30 or more.
+   Date/trip ID, hive count, loading/travel/unloading/return minutes.
+   Record rainy/windy trips separately; do not combine weather conditions.
+5. Other-route and nontransport task times: durations by stage and batch size.
+6. Inventory: initial stock, actual feed kg/hive and frames/hive, reorder
+   policy, order quantities, supplier lead times, unit costs, stockouts.
+   Confirm if frames are consumed, reused or returned to storage.
+7. Economics: truck and labor costs, readiness costs, purchase cost,
+   actual harvest kg/hive, actual variation and evidence of delay effects.
+8. Validation evidence: actual last completion minus deadline in hours,
+   and on-time hive counts for each stage of an observed comparable plan.
+   Negative hours mean early. Missing observations remain blank.
+9. Reference solution: obtain the owner's original Excel schedule and
+   compare releases, deadlines and actual resource assumptions.
+10. Owner review: verify model logic, assumptions, feasibility constraints,
+    and observed-vs-modeled output differences before drawing conclusions.

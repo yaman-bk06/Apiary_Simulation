@@ -1,0 +1,9 @@
+V8 verification
+18 Python unit tests: passed (test_model, test_scenarios, test_transport_analysis).
+model.py and scenarios.py compared byte-for-byte with V7: identical.
+S0 seed 46 standalone WebGL replay: browser smoke checks passed; all 22 guided steps generated,
+including harvest, preparation, opening, extraction, packing, wrapping, storage and weather.
+Sampled hive, frame, and honey trips: loading, outbound, unloading and return phases matched actual ledger.
+Sampled hive trip: continuous position at departure, arrival and delivery; fixed dock position during unloading.
+Manual guided tour and warehouse entry checked. The HTML is a saved replay, not the simulation engine.
+Visualization-only deadhead moves, cargo models and site geometry are illustrative; no ledger changes.

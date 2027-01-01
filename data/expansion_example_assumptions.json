@@ -1,0 +1,121 @@
+{
+  "replications": 300,
+  "base_seed": 42,
+  "plans": [
+    [
+      "S0",
+      {
+        "scenario": {
+          "decision": "S0",
+          "yield_mode": "random",
+          "warm": "4",
+          "incidents": true,
+          "winter": true,
+          "point_cost": null,
+          "seasonal_cost": null
+        },
+        "trucks": 3,
+        "extra_crew": 0,
+        "shops": 1,
+        "demand": 12.0,
+        "daily_capacity": 8.0,
+        "second_travel": 12.0,
+        "truck_cost": null,
+        "worker_cost": null,
+        "shop_cost": null
+      }
+    ],
+    [
+      "T+",
+      {
+        "scenario": {
+          "decision": "S0",
+          "yield_mode": "random",
+          "warm": "4",
+          "incidents": true,
+          "winter": true,
+          "point_cost": null,
+          "seasonal_cost": null
+        },
+        "trucks": 4,
+        "extra_crew": 0,
+        "shops": 1,
+        "demand": 12.0,
+        "daily_capacity": 8.0,
+        "second_travel": 12.0,
+        "truck_cost": null,
+        "worker_cost": null,
+        "shop_cost": null
+      }
+    ],
+    [
+      "TC+",
+      {
+        "scenario": {
+          "decision": "S0",
+          "yield_mode": "random",
+          "warm": "4",
+          "incidents": true,
+          "winter": true,
+          "point_cost": null,
+          "seasonal_cost": null
+        },
+        "trucks": 4,
+        "extra_crew": 2,
+        "shops": 1,
+        "demand": 12.0,
+        "daily_capacity": 8.0,
+        "second_travel": 12.0,
+        "truck_cost": null,
+        "worker_cost": null,
+        "shop_cost": null
+      }
+    ],
+    [
+      "R+",
+      {
+        "scenario": {
+          "decision": "S0",
+          "yield_mode": "random",
+          "warm": "4",
+          "incidents": true,
+          "winter": true,
+          "point_cost": null,
+          "seasonal_cost": null
+        },
+        "trucks": 3,
+        "extra_crew": 0,
+        "shops": 2,
+        "demand": 12.0,
+        "daily_capacity": 8.0,
+        "second_travel": 12.0,
+        "truck_cost": null,
+        "worker_cost": null,
+        "shop_cost": null
+      }
+    ],
+    [
+      "TR+",
+      {
+        "scenario": {
+          "decision": "S0",
+          "yield_mode": "random",
+          "warm": "4",
+          "incidents": true,
+          "winter": true,
+          "point_cost": null,
+          "seasonal_cost": null
+        },
+        "trucks": 4,
+        "extra_crew": 2,
+        "shops": 2,
+        "demand": 12.0,
+        "daily_capacity": 8.0,
+        "second_travel": 12.0,
+        "truck_cost": null,
+        "worker_cost": null,
+        "shop_cost": null
+      }
+    ]
+  ]
+}
